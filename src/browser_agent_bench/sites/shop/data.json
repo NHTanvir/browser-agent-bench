@@ -1,0 +1,12 @@
+{"products": [
+  {"sku": "aa-4pk", "name": "AA batteries (4 pack)", "price": 5.99},
+  {"sku": "usbc-1m", "name": "USB-C cable 1 m", "price": 7.49},
+  {"sku": "hdmi-2m", "name": "HDMI cable 2 m", "price": 9.99},
+  {"sku": "lamp-led", "name": "LED desk lamp", "price": 12.0},
+  {"sku": "mouse-wl", "name": "Wireless mouse", "price": 14.99},
+  {"sku": "hub-4p", "name": "4-port USB hub", "price": 18.5},
+  {"sku": "gift-card", "name": "Gift card", "price": 25.0},
+  {"sku": "kbd-mini", "name": "Mini keyboard", "price": 29.0}
+ ],
+ "addresses": {"home": "12 Oak Street, Springfield", "work": "400 Market Road, Springfield"},
+ "shipping": {"standard": 4.99, "express": 12.99, "pickup": 0.0}}

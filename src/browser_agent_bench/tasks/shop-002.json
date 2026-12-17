@@ -1,0 +1,25 @@
+{
+  "id": "shop-002",
+  "site": "shop",
+  "category": "checkout",
+  "instruction": "Buy three packs of AA batteries and ship them to the saved work address with express shipping.",
+  "start_url": "http://shop.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "order_equals",
+    "args": {
+      "items": {
+        "aa-4pk": 3
+      },
+      "address": "work",
+      "shipping": "express"
+    }
+  }
+}

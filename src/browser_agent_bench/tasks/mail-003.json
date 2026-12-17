@@ -1,0 +1,23 @@
+{
+  "id": "mail-003",
+  "site": "mail",
+  "category": "compose",
+  "instruction": "Send an email to hr@corp.test with the subject 'Vacation' and the body 'Requesting 3 days off in May.'",
+  "start_url": "http://mail.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "email_sent",
+    "args": {
+      "to": "hr@corp.test",
+      "subject": "Vacation",
+      "body_contains": "3 days off"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "flights-002",
+  "site": "flights",
+  "category": "booking",
+  "instruction": "Book the cheapest flight, with any number of stops, from NYC to LAX on 2026-03-02 for Grace Hopper with 2 checked bags.",
+  "start_url": "http://flights.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "booking_equals",
+    "args": {
+      "flight_id": "F102",
+      "passenger": "Grace Hopper",
+      "bags": 2
+    }
+  }
+}

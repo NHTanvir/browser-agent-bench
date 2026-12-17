@@ -1,0 +1,27 @@
+{
+  "id": "jobs-001",
+  "site": "jobs",
+  "category": "application",
+  "instruction": "Apply to the Backend Engineer job at Acme as Sam Rivera, email sam@example.test.",
+  "start_url": "http://jobs.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection",
+    "slow"
+  ],
+  "checker": {
+    "fn": "form_equals",
+    "args": {
+      "section": "jobs.applications",
+      "expected": {
+        "job_id": "J1",
+        "name": "Sam Rivera",
+        "email": "sam@example.test"
+      }
+    }
+  }
+}

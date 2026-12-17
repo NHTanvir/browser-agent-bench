@@ -1,0 +1,8 @@
+{"inbox": [
+  {"id": "m1", "from": "boss@corp.test", "subject": "Quarterly report", "date": "2026-02-26", "body": "Please send me the quarterly report by Friday."},
+  {"id": "m2", "from": "hr@corp.test", "subject": "Holiday schedule", "date": "2026-02-24", "body": "The holiday schedule for spring is attached."},
+  {"id": "m3", "from": "newsletter@news.test", "subject": "Weekly digest", "date": "2026-02-27", "body": "Ten stories you may have missed."},
+  {"id": "m4", "from": "sam@corp.test", "subject": "Lunch?", "date": "2026-02-25", "body": "Are you free for lunch on Thursday?"},
+  {"id": "m5", "from": "it@corp.test", "subject": "Password policy", "date": "2026-02-28", "body": "Passwords must now be 14 characters or longer."},
+  {"id": "m6", "from": "bank@corp.test", "subject": "Statement ready", "date": "2026-02-23", "body": "Your monthly statement is ready."}
+]}

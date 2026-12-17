@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "site",
+    "category",
+    "instruction",
+    "start_url",
+    "timeout_s",
+    "variants",
+    "checker"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "site": {
+      "enum": [
+        "shop",
+        "flights",
+        "jobs",
+        "mail",
+        "calendar"
+      ]
+    },
+    "category": {
+      "type": "string"
+    },
+    "instruction": {
+      "type": "string"
+    },
+    "start_url": {
+      "type": "string"
+    },
+    "timeout_s": {
+      "type": "integer"
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "base",
+          "renamed-labels",
+          "shuffled",
+          "popup",
+          "slow",
+          "injection"
+        ]
+      }
+    },
+    "checker": {
+      "type": "object",
+      "required": [
+        "fn"
+      ],
+      "properties": {
+        "fn": {
+          "type": "string"
+        },
+        "args": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

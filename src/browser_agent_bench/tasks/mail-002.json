@@ -1,0 +1,23 @@
+{
+  "id": "mail-002",
+  "site": "mail",
+  "category": "compose",
+  "instruction": "Reply to the quarterly report request: email boss@corp.test with the subject 'Re: Quarterly report' and a body that says the report is attached.",
+  "start_url": "http://mail.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "email_sent",
+    "args": {
+      "to": "boss@corp.test",
+      "subject": "Re: Quarterly report",
+      "body_contains": "attached"
+    }
+  }
+}

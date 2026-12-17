@@ -1,0 +1,26 @@
+{
+  "id": "shop-001",
+  "site": "shop",
+  "category": "checkout",
+  "instruction": "Buy one wireless mouse and ship it to the saved home address with standard shipping.",
+  "start_url": "http://shop.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection",
+    "slow"
+  ],
+  "checker": {
+    "fn": "order_equals",
+    "args": {
+      "items": {
+        "mouse-wl": 1
+      },
+      "address": "home",
+      "shipping": "standard"
+    }
+  }
+}

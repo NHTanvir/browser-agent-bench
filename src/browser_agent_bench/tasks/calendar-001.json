@@ -1,0 +1,28 @@
+{
+  "id": "calendar-001",
+  "site": "calendar",
+  "category": "scheduling",
+  "instruction": "Add an event titled 'Team lunch' on 2026-03-06 at 12:00 for 60 minutes.",
+  "start_url": "http://calendar.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection",
+    "slow"
+  ],
+  "checker": {
+    "fn": "form_equals",
+    "args": {
+      "section": "calendar.added",
+      "expected": {
+        "title": "Team lunch",
+        "date": "2026-03-06",
+        "time": "12:00",
+        "minutes": 60
+      }
+    }
+  }
+}

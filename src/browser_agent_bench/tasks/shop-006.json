@@ -1,0 +1,26 @@
+{
+  "id": "shop-006",
+  "site": "shop",
+  "category": "checkout",
+  "instruction": "Buy one LED desk lamp and one 4-port USB hub, ship to the saved work address, standard shipping.",
+  "start_url": "http://shop.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "order_equals",
+    "args": {
+      "items": {
+        "lamp-led": 1,
+        "hub-4p": 1
+      },
+      "address": "work",
+      "shipping": "standard"
+    }
+  }
+}
