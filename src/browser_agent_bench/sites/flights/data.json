@@ -1,0 +1,12 @@
+{"flights": [
+  {"id": "F101", "from": "NYC", "to": "LAX", "date": "2026-03-02", "depart": "08:00", "price": 189, "stops": 0},
+  {"id": "F102", "from": "NYC", "to": "LAX", "date": "2026-03-02", "depart": "11:30", "price": 149, "stops": 1},
+  {"id": "F103", "from": "NYC", "to": "LAX", "date": "2026-03-02", "depart": "17:45", "price": 215, "stops": 0},
+  {"id": "F201", "from": "BOS", "to": "SEA", "date": "2026-03-05", "depart": "07:00", "price": 240, "stops": 0},
+  {"id": "F202", "from": "BOS", "to": "SEA", "date": "2026-03-05", "depart": "13:30", "price": 210, "stops": 1},
+  {"id": "F203", "from": "BOS", "to": "SEA", "date": "2026-03-05", "depart": "18:45", "price": 198, "stops": 1},
+  {"id": "F301", "from": "SFO", "to": "NYC", "date": "2026-03-09", "depart": "09:10", "price": 320, "stops": 0},
+  {"id": "F302", "from": "SFO", "to": "NYC", "date": "2026-03-09", "depart": "14:20", "price": 280, "stops": 1},
+  {"id": "F401", "from": "LAX", "to": "SFO", "date": "2026-03-12", "depart": "10:00", "price": 89, "stops": 0},
+  {"id": "F402", "from": "LAX", "to": "SFO", "date": "2026-03-12", "depart": "16:00", "price": 99, "stops": 0}
+]}

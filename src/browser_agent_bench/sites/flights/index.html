@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Bench Flights</title><link rel="stylesheet" href="/common.css"></head>
+<body><h1>Bench Flights</h1><div id="msg" role="status"></div>
+<form id="search"><label>From <input id="from" value="NYC"></label><label>To <input id="to" value="LAX"></label><label>Date <input id="date" type="date" value="2026-03-02"></label><button>{{label:search}}</button></form>
+<div id="results"></div>
+<form id="passenger" hidden><h2>Passenger</h2><label>Name <input id="name"></label><label>Checked bags <input id="bags" type="number" min="0" max="3" value="0"></label><button>{{label:book}}</button></form>
+<script src="/app.js"></script></body></html>
