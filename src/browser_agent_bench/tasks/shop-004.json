@@ -1,0 +1,25 @@
+{
+  "id": "shop-004",
+  "site": "shop",
+  "category": "checkout",
+  "instruction": "Buy the cheapest product in the shop, ship it to the saved home address and choose store pickup.",
+  "start_url": "http://shop.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "order_equals",
+    "args": {
+      "items": {
+        "aa-4pk": 1
+      },
+      "address": "home",
+      "shipping": "pickup"
+    }
+  }
+}

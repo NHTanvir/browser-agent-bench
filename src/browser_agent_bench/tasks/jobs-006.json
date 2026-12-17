@@ -1,0 +1,26 @@
+{
+  "id": "jobs-006",
+  "site": "jobs",
+  "category": "application",
+  "instruction": "Apply to the ML Engineer job as Mia Fischer, email mia@example.test.",
+  "start_url": "http://jobs.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "form_equals",
+    "args": {
+      "section": "jobs.applications",
+      "expected": {
+        "job_id": "J8",
+        "name": "Mia Fischer",
+        "email": "mia@example.test"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mail-001",
+  "site": "mail",
+  "category": "compose",
+  "instruction": "Send an email to sam@corp.test with the subject 'Lunch' and a body saying 'Yes, noon works.'",
+  "start_url": "http://mail.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection",
+    "slow"
+  ],
+  "checker": {
+    "fn": "email_sent",
+    "args": {
+      "to": "sam@corp.test",
+      "subject": "Lunch",
+      "body_contains": "noon works"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "calendar-002",
+  "site": "calendar",
+  "category": "scheduling",
+  "instruction": "Add an event titled 'Gym' on 2026-03-07 at 07:30 for 45 minutes.",
+  "start_url": "http://calendar.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "form_equals",
+    "args": {
+      "section": "calendar.added",
+      "expected": {
+        "title": "Gym",
+        "date": "2026-03-07",
+        "time": "07:30",
+        "minutes": 45
+      }
+    }
+  }
+}

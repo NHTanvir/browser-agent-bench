@@ -1,0 +1,26 @@
+{
+  "id": "jobs-003",
+  "site": "jobs",
+  "category": "application",
+  "instruction": "Apply to the remote Technical Writer job as Priya Nair, email priya@example.test.",
+  "start_url": "http://jobs.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "form_equals",
+    "args": {
+      "section": "jobs.applications",
+      "expected": {
+        "job_id": "J6",
+        "name": "Priya Nair",
+        "email": "priya@example.test"
+      }
+    }
+  }
+}

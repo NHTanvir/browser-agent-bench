@@ -1,0 +1,21 @@
+{
+  "id": "calendar-004",
+  "site": "calendar",
+  "category": "lookup",
+  "instruction": "What time is the Review meeting on 2026-03-03? Answer as HH:MM.",
+  "start_url": "http://calendar.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "answer_equals",
+    "args": {
+      "answer": "14:00"
+    }
+  }
+}

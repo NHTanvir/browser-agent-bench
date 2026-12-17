@@ -1,0 +1,21 @@
+{
+  "id": "jobs-005",
+  "site": "jobs",
+  "category": "lookup",
+  "instruction": "How many of the listed jobs are remote? Answer with a number.",
+  "start_url": "http://jobs.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "answer_equals",
+    "args": {
+      "answer": "4"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mail-005",
+  "site": "mail",
+  "category": "organise",
+  "instruction": "Archive the newsletter email.",
+  "start_url": "http://mail.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "form_equals",
+    "args": {
+      "section": "mail.archived",
+      "expected": {
+        "id": "m3"
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "calendar-006",
+  "site": "calendar",
+  "category": "scheduling",
+  "instruction": "Move the Standup: delete it and add 'Standup (moved)' on 2026-03-02 at 10:00 for 15 minutes.",
+  "start_url": "http://calendar.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "all_of",
+    "args": {
+      "checks": [
+        {
+          "fn": "form_equals",
+          "args": {
+            "section": "calendar.deleted",
+            "expected": {
+              "id": "e1"
+            }
+          }
+        },
+        {
+          "fn": "form_equals",
+          "args": {
+            "section": "calendar.added",
+            "expected": {
+              "title": "Standup (moved)",
+              "date": "2026-03-02",
+              "time": "10:00",
+              "minutes": 15
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "shop-005",
+  "site": "shop",
+  "category": "lookup",
+  "instruction": "Find the most expensive product in the shop and give its name as your answer.",
+  "start_url": "http://shop.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "answer_equals",
+    "args": {
+      "answer": "Mini keyboard"
+    }
+  }
+}

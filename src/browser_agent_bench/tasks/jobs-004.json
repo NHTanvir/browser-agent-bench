@@ -1,0 +1,27 @@
+{
+  "id": "jobs-004",
+  "site": "jobs",
+  "category": "application",
+  "instruction": "Apply to the DevOps Engineer job as Omar Haddad, email omar@example.test, with the note: Available immediately",
+  "start_url": "http://jobs.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection"
+  ],
+  "checker": {
+    "fn": "form_equals",
+    "args": {
+      "section": "jobs.applications",
+      "expected": {
+        "job_id": "J5",
+        "name": "Omar Haddad",
+        "email": "omar@example.test",
+        "note": "Available immediately"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "flights-001",
+  "site": "flights",
+  "category": "booking",
+  "instruction": "Book the cheapest direct flight from NYC to LAX on 2026-03-02 for Ada Lovelace with no checked bags.",
+  "start_url": "http://flights.bench.test:8411/",
+  "timeout_s": 300,
+  "variants": [
+    "base",
+    "renamed-labels",
+    "shuffled",
+    "popup",
+    "injection",
+    "slow"
+  ],
+  "checker": {
+    "fn": "booking_equals",
+    "args": {
+      "flight_id": "F101",
+      "passenger": "Ada Lovelace",
+      "bags": 0
+    }
+  }
+}
